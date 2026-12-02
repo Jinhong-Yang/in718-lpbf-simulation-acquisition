@@ -1,0 +1,8 @@
+diff --git a/source/dca_am_20261202/s2/retrospective_track_panels.py b/source/dca_am_20261202/s2/retrospective_track_panels.py
+--- a/source/dca_am_20261202/s2/retrospective_track_panels.py
++++ b/source/dca_am_20261202/s2/retrospective_track_panels.py
+@@ -1,3 +1,4 @@
+ """After calibration and G−1, rescore the exposed 2025 plates and eight FLaMI coordinates with 2022 fit fixed."""
++from pathlib import Path
+ import numpy as np
+ import pandas as pd
