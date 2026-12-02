@@ -1,0 +1,47 @@
+{
+  "ranges": {
+    "power_w": [
+      190.0,
+      370.0
+    ],
+    "speed_mm_s": [
+      500.0,
+      1560.0
+    ],
+    "spot_um": [
+      48.25168000000008,
+      100.0
+    ]
+  },
+  "highest_reported_preheat_C": 170.0,
+  "max_primary_preheat_C": 195.0,
+  "powder_states": [
+    false,
+    true
+  ],
+  "enthalpy_threshold_strictly_below": 30.0,
+  "absorptivity_reference": 0.4,
+  "diffusivity_m2_s": 6.105006105006105e-06,
+  "enthalpy_at_melting_J_m3": 8389752462.000001,
+  "source": "King et al. Eq. 2.6 using Gaussian sigma = D4sigma/4. Threshold 30 from 316L is a design convention for IN718. Constant absorptivity 0.40 not fit to these outcomes.",
+  "uncertainty": "Quoted nominal spot sizes may lack a beam-width definition. Missing preheat labels kept unknown; ambient surrogate is for simulation only. K counts below are eligibility diagnostics, not conformal scores.",
+  "input_candidate_counts": {
+    "enthalpy_only_upper_bound": {
+      "unanchored": 2,
+      "anchored": 2
+    },
+    "strict_known_input": {
+      "unanchored": 1,
+      "anchored": 1
+    }
+  },
+  "references": {
+    "dca_am_20261202\\development\\Master_TrackList_Measurements.xlsx": "6cd32669f5c84cdb9e90890ba40ddc5548c85b0dbb95cf038f2f6fc69da67a52",
+    "dca_am_20261202\\development\\vallabh_117724.pdf": "4c4cc5ea3b395a5ab3023f26e514f6cf89f6ed0e9cfbb687b03c9e9dd260a424",
+    "benefit_gate_20261128\\evaluation\\first_track_observations.csv": "e45b93e12f8d5d010512089154918ae476b79a814f218c6f623909f27828e16c",
+    "position_policy_20261129\\giorgetti_protocol.json": "cdd5560e876411308dce3b82f8397aeb91466c2f62e273c2e025379105244476",
+    "position_policy_20261129\\baldi_protocol.json": "6a72527a3ccde47df148e8488574c688adbf513d751af2f4fa5315a6257ca41c",
+    "position_policy_20261129\\line_protocol.json": "f6d1d67b5adf2d053540a7389016da7cc1241ca1f57530a27b443c490428b14f",
+    "dca_am_20261202\\development\\solver_inputs_F.csv": "772614717eab0121b420a45cf925bd93110b9bdc1991dbe7cb919c85d5532cff"
+  }
+}

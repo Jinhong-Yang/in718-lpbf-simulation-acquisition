@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-02T04:14:46.530422+00:00",
+  "seed": 2026120201,
+  "count": 48,
+  "blocks": 12,
+  "previous_unique": 352,
+  "overlap": 0,
+  "minimum_gap_to_old": 0.03405176421835571,
+  "minimum_gap_internal": 0.05478314217592606,
+  "geometry_source_hashes": {
+    "benefit_gate_20261128\\design.json": "14758b579998b24ac29cde650993f423dea850c9625df5098a68607a4308254c",
+    "h200_completion_20261127\\world_design.json": "6186aed3cc20443443ef28a0b8684083e48ae5c90a3558a8c96644bf93097133",
+    "selective_ppo_20261127\\start_abstention\\protocol.json": "3ffc6a2f476ae3957d91c507e45457b595c888177bcf42144da241e1e45bd762",
+    "position_policy_20261129\\geometry.json": "32faa47899c349e88a786519fe30e6266d84fe845a6cf70706a88e201d7c4529",
+    "position_policy_20261129\\factorial_geometry.json": "434749f8cdd9c4c9713b12e0f0896a131fdc7187c67c963ead83656ba523c4b8",
+    "position_policy_20261129\\pool_protocol.json": "a66d6ee2bef4be4497783276363263555f624bec25280c565f8fad9fd53856ea",
+    "position_policy_20261129\\disagreement\\selected.csv": "fdb7a5e1e15a9ee656bc05088bb9db3d0bdcc53da58307be7d31f65ad7bcdc0c",
+    "q1_followup_20261129\\run_20261129\\independent24\\panel.csv": "dfff341914cfe1c9a954a86407e233fd54dd71a643e1a6a25615703503e5eb2c"
+  },
+  "sha256": "53d9b762db6126e13d50738557e4ce0f5f95b5870af2cd3169c901f2853b3c90",
+  "script": "5561ed9196ef3829601637a62591191b46838833cddf430cbb3e45fad445b2a1",
+  "coordinate_definition": "Normalized log length and lag, inherited support.",
+  "scope": "Input geometry only. No fields or synthetic outcomes were read or scored."
+}

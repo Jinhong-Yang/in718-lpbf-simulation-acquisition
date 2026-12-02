@@ -1,0 +1,92 @@
+{
+  "M7_binding_sources_for_two_cases": [
+    1,
+    0
+  ],
+  "all_matching_families_excluded": {
+    "adopted": {
+      "M6": false,
+      "M7": false,
+      "M8": false,
+      "M9": false
+    },
+    "eligible_by_method": {
+      "M6": 0,
+      "M7": 0,
+      "M8": 0,
+      "M9": 0
+    },
+    "excluded_campaigns": [
+      "multi"
+    ]
+  },
+  "anchor_only_added_campaign_counts": {
+    "M6": 2,
+    "M7": 2,
+    "M8": 1,
+    "M9": 2
+  },
+  "exact_rank_counts": {
+    "distinct": {
+      "1": {
+        "all_labelings": 20,
+        "covered_labelings": 10
+      },
+      "2": {
+        "all_labelings": 30,
+        "covered_labelings": 20
+      },
+      "3": {
+        "all_labelings": 20,
+        "covered_labelings": 15
+      },
+      "4": {
+        "all_labelings": 5,
+        "covered_labelings": 4
+      }
+    },
+    "tied": {
+      "1": {
+        "all_labelings": 20,
+        "covered_labelings": 14
+      },
+      "2": {
+        "all_labelings": 30,
+        "covered_labelings": 27
+      },
+      "3": {
+        "all_labelings": 20,
+        "covered_labelings": 20
+      },
+      "4": {
+        "all_labelings": 5,
+        "covered_labelings": 5
+      }
+    }
+  },
+  "external_physical_test_campaigns": 0,
+  "kind": "analytical fixtures",
+  "one_eligible_positive_control": {
+    "adopted": {
+      "M6": true,
+      "M7": true,
+      "M8": true,
+      "M9": true
+    },
+    "eligible_by_method": {
+      "M6": 1,
+      "M7": 1,
+      "M8": 1,
+      "M9": 1
+    },
+    "excluded_campaigns": []
+  },
+  "physical_K_scores": 0,
+  "scorer_files": {
+    "development/certificate_model.py": "e57a239a8657bc7e7c444c9187d34c8a097806492ba028ab290beb4a2c5efb97",
+    "s4/campaign_pipeline.py": "c760edf16a601831cb6bad1b51206f513c3f06d9ef1896ed1800329d0bd91507",
+    "s4/registered_forecast.py": "9798e6a4ad6f0b7703fcd93ed944e579cb12cddef76a9f95d28e67018810d6d5",
+    "tests/check_campaign_calibration.py": "df25976ef965f144301136855a10030e1e1e4f8747cf525b85fc873450cec5f9"
+  },
+  "single_vs_triplicate_campaign_score_match": true
+}

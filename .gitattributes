@@ -1,0 +1,4 @@
+# Keep SHA-256 values identical across Windows and Unix checkouts.
+deposit/** -text
+source/** -text
+SHA256SUMS text eol=lf

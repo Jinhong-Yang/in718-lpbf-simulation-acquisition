@@ -1,0 +1,1 @@
+campaign_id,stratum_id,condition_id,source_table_or_figure,alloy,machine,substrate,power_W,speed_mm_s,spot_um,spot_definition,spot_provenance,preheat_C,powder_present,powder_layer_um,depth_reference_plane,track_count,section_count,replicate_count,input_missing_reason

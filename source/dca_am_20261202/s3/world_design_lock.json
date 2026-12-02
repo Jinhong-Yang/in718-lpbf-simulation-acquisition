@@ -1,0 +1,20 @@
+{
+  "date_utc": "2026-12-02T04:39:18.007320+00:00",
+  "seed": 2026120205,
+  "panels": 2,
+  "per_panel_scenarios": 2,
+  "per_panel_scenario_cells": 36,
+  "worlds_per_cell": 50,
+  "campaigns_per_world": 7,
+  "total_campaign_role_rows": 50400,
+  "independent_worlds_per_panel_before_paired_shift": 1800,
+  "total_rows_do_not_count_as_independent": true,
+  "grid_sha256": "2df5c84f459eaf1f0cb83be324c8ae705b1a1fda0c28f06d7f7b59cb10830b52",
+  "compressed_design_sha256": "8aeccd73024b7d8498b52a7a20f8dafa8ad5ebd4015612da17ef4e3714171a6b",
+  "uncompressed_world_sha256": "1fa580155ed1b02374b1e2ae8f54515a7b23835b9e3cd83d68715779e184fe26",
+  "F_K_input_domain_sha256": "d615e442f17f72f5fd956a1ed5b71b29db330c0de03c20b76bc980b4be93e363",
+  "geometry_lock_sha256": "d0e3803cd7034ea18155db3d4c8b0c0e5aa8769cefdfaa21f5b3b560869d2505",
+  "program_sha256": "42cdc61a7d5714bcad038f90423b8cb7fdfa53df7c69b53bfafcc5a6671e7345",
+  "randomization": "Parameters shared across the matched/shifted pair apart from the multiplicative test offset. Report cluster intervals at block x unique physical source. Repeats and pseudo-campaigns are not physical experiments.",
+  "scope": "Unscored assignment. No fresh multitrack fields generated and no synthetic endpoint calculated."
+}

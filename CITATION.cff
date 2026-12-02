@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the authors and the version of this research protocol you used."
+title: "Protocol for discrepancy-certified acquisition of thermal simulations for IN718 laser powder bed fusion"
+version: "protocol-v1"
+doi: "10.5281/zenodo.24737467"
+repository-code: "https://github.com/Jinhong-Yang/in718-lpbf-simulation-acquisition"
+authors:
+  - given-names: "Hyojin"
+    family-names: "Park"
+  - given-names: "Jinhong"
+    family-names: "Yang"
